@@ -1,0 +1,1 @@
+Reference `..\..\src\UsersApi\UsersApi.csproj` added to the project.
